@@ -45,7 +45,307 @@ const CREATIONS = [
       },
       {
         src: "images/flan_pralin2.webp",
-        alt: "Focus sur l'ensemble de l'entremets."
+        alt: "Visuel à la découpe."
+      }
+    ],
+    description:
+      "",
+    technique: [
+      { label: "", value: "" },
+      { label: "", value: "" },
+      { label: "", value: "" }
+    ],
+    reflection: {
+      positif: "",
+      axes: ""
+    }
+  },
+  {
+    id: "flanpat",
+    title: "Le Flan Pâtissier",
+    tags: ["Foncage", "Apprentissage"],
+    date: "novembre 2026",
+    images: [
+      {
+        src: "images/flan_patissier1.webp",
+        alt: "Flan Pâtissier"
+      },
+    ],
+    description:
+      "",
+    technique: [
+      { label: "", value: "" },
+      { label: "", value: "" },
+      { label: "", value: "" }
+    ],
+    reflection: {
+      positif: "",
+      axes: ""
+    }
+  },
+  {
+    id: "cakeschocosecs",
+    title: "Les Cakes Chocolat aux Fruits Secs",
+    tags: ["Gâteaux de voyage", "Apprentissage"],
+    date: "novembre 2026",
+    images: [
+      {
+        src: "images/cakes_chocsec1.webp",
+        alt: "Cakes Choco Fruits Secs"
+      },
+    ],
+    description:
+      "",
+    technique: [
+      { label: "", value: "" },
+      { label: "", value: "" },
+      { label: "", value: "" }
+    ],
+    reflection: {
+      positif: "",
+      axes: ""
+    }
+  },
+  {
+    id: "croissants",
+    title: "Les Croissants Pur Beurre",
+    tags: ["Pâtes levées", "Apprentissage"],
+    date: "novembre 2026",
+    images: [
+      {
+        src: "images/croissants3.webp",
+        alt: "Croissants après cuisson"
+      },
+      {
+        src: "images/croissants1.webp",
+        alt: "Croissants après le façonnage."
+      },
+      {
+        src: "images/croissants2.webp",
+        alt: "Croissants après apprêtage"
+      }
+    ],
+    description:
+      "",
+    technique: [
+      { label: "", value: "" },
+      { label: "", value: "" },
+      { label: "", value: "" }
+    ],
+    reflection: {
+      positif: "",
+      axes: ""
+    }
+  },
+  {
+    id: "foretnoire",
+    title: "Les Forêts Noires Individuelles",
+    tags: ["Entremets", "Apprentissage"],
+    date: "novembre 2026",
+    images: [
+      {
+        src: "images/foret_noire1.webp",
+        alt: "Focus sur les Forêts Noires"
+      },
+    ],
+    description:
+      "",
+    technique: [
+      { label: "", value: "" },
+      { label: "", value: "" },
+      { label: "", value: "" }
+    ],
+    reflection: {
+      positif: "",
+      axes: ""
+    }
+  },
+  {
+    id: "eclairsjaponais",
+    title: "Les Éclairs Japonais",
+    tags: ["Pâte à choux", "Apprentissage"],
+    date: "novembre 2026",
+    images: [
+      {
+        src: "images/eclairs_jap1.webp",
+        alt: "Focus sur les éclairs japonais"
+      }
+    ],
+    description:
+      "",
+    technique: [
+      { label: "", value: "" },
+      { label: "", value: "" },
+      { label: "", value: "" }
+    ],
+    reflection: {
+      positif: "",
+      axes: ""
+    }
+  },
+  {
+    id: "tartenormandepom",
+    title: "La Tarte Normande aux Pommes",
+    tags: ["Foncage", "Créations fruitées"],
+    date: "novembre 2026",
+    images: [
+      {
+        src: "images/normande_pomme1.webp",
+        alt: "La Tarte Normande Pomme"
+      }
+    ],
+    description:
+      "",
+    technique: [
+      { label: "", value: "" },
+      { label: "", value: "" },
+      { label: "", value: "" }
+    ],
+    reflection: {
+      positif: "",
+      axes: ""
+    }
+  },
+  {
+    id: "painslait",
+    title: "Les Pains au Lait",
+    tags: ["Pâtes levées"],
+    date: "novembre 2026",
+    images: [
+      {
+        src: "images/pains_lait1.webp",
+        alt: "Pains au Lait"
+      },
+      {
+        src: "images/pains_lait3.webp",
+        alt: "Focus sur un pain au lait"
+      },
+      {
+        src: "images/pains_lait2.webp",
+        alt: "Pain au lait à la découpe"
+      }
+    ],
+    description:
+      "",
+    technique: [
+      { label: "", value: "" },
+      { label: "", value: "" },
+      { label: "", value: "" }
+    ],
+    reflection: {
+      positif: "",
+      axes: ""
+    }
+  },
+  {
+    id: "tarteframboise",
+    title: "La Tarte Framboise",
+    tags: ["Foncage", "Apprentissage", "Créations fruitées"],
+    date: "octobre 2026",
+    images: [
+      {
+        src: "images/tarte_framboise1.webp",
+        alt: "Focus sur la Décoration de la Tarte Framboise"
+      }
+    ],
+    description:
+      "",
+    technique: [
+      { label: "", value: "" },
+      { label: "", value: "" },
+      { label: "", value: "" }
+    ],
+    reflection: {
+      positif: "",
+      axes: ""
+    }
+  },
+  {
+    id: "flanpralinenoisette",
+    title: "Le Flan Pâtissier Praliné Noisette",
+    tags: ["Foncage"],
+    date: "octobre 2026",
+    images: [
+      {
+        src: "images/flan_pralin.webp",
+        alt: "Flan Pâtissier Praliné Noisette"
+      },
+      {
+        src: "images/flan_pralin2.webp",
+        alt: "Visuel à la découpe."
+      }
+    ],
+    description:
+      "",
+    technique: [
+      { label: "", value: "" },
+      { label: "", value: "" },
+      { label: "", value: "" }
+    ],
+    reflection: {
+      positif: "",
+      axes: ""
+    }
+  },
+  {
+    id: "tartecitrmer",
+    title: "La Tarte Citron Meringuée",
+    tags: ["Foncage"],
+    date: "octobre 2026",
+    images: [
+      {
+        src: "images/tarte_citron1.webp",
+        alt: "Focus sur le Pochage de la Meringue Italienne."
+      }
+    ],
+    description:
+      "",
+    technique: [
+      { label: "", value: "" },
+      { label: "", value: "" },
+      { label: "", value: "" }
+    ],
+    reflection: {
+      positif: "",
+      axes: ""
+    }
+  },
+  {
+    id: "cakefruitsconfis",
+    title: "Le Cake aux Fruits Confits",
+    tags: ["Gâteaux de voyage", "Apprentissage"],
+    date: "octobre 2026",
+    images: [
+      {
+        src: "images/cake_confit.webp",
+        alt: "Le Cake aux Fruits Confits"
+      }
+    ],
+    description:
+      "",
+    technique: [
+      { label: "", value: "" },
+      { label: "", value: "" },
+      { label: "", value: "" }
+    ],
+    reflection: {
+      positif: "",
+      axes: ""
+    }
+  },
+  {
+    id: "flanpralinenoisette",
+    title: "Le Flan Pâtissier Praliné Noisette",
+    tags: ["Foncage"],
+    date: "octobre 2026",
+    images: [
+      {
+        src: "images/flan_pralin.webp",
+        alt: "Flan Pâtissier Praliné Noisette"
+      },
+      {
+        src: "images/flan_pralin2.webp",
+        alt: "Visuel à la découpe."
       }
     ],
     description:
