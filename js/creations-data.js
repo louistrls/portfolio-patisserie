@@ -34,6 +34,33 @@
 
 const CREATIONS = [
   {
+    id: "flanpralinenoisette",
+    title: "Le Flan Pâtissier Praliné Noisette",
+    tags: ["Foncage"],
+    date: "octobre 2026",
+    images: [
+      {
+        src: "images/flan_pralin.webp",
+        alt: "Flan Pâtissier Praliné Noisette"
+      },
+      {
+        src: "images/flan_pralin2.webp",
+        alt: "Focus sur l'ensemble de l'entremets."
+      }
+    ],
+    description:
+      "",
+    technique: [
+      { label: "", value: "" },
+      { label: "", value: "" },
+      { label: "", value: "" }
+    ],
+    reflection: {
+      positif: "",
+      axes: ""
+    }
+  },
+  {
     id: "macaronframboise",
     title: "Le Macaron Framboise Cardamome",
     tags: ["Entremets", "Créations fruitées"],
