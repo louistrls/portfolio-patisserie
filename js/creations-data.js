@@ -34,36 +34,9 @@
 
 const CREATIONS = [
   {
-    id: "flanpralinenoisette",
-    title: "Le Flan Pâtissier Praliné Noisette",
-    tags: ["Foncage"],
-    date: "octobre 2026",
-    images: [
-      {
-        src: "images/flan_pralin.webp",
-        alt: "Flan Pâtissier Praliné Noisette"
-      },
-      {
-        src: "images/flan_pralin2.webp",
-        alt: "Visuel à la découpe."
-      }
-    ],
-    description:
-      "",
-    technique: [
-      { label: "", value: "" },
-      { label: "", value: "" },
-      { label: "", value: "" }
-    ],
-    reflection: {
-      positif: "",
-      axes: ""
-    }
-  },
-  {
     id: "flanpat",
     title: "Le Flan Pâtissier",
-    tags: ["Foncage", "Apprentissage"],
+    tags: ["Fonçage", "Apprentissage"],
     date: "novembre 2026",
     images: [
       {
@@ -72,7 +45,7 @@ const CREATIONS = [
       },
     ],
     description:
-      "",
+      "Le flan pâtissier de vitrine, réalisé en série au lycée : un fond de pâte foncé haut, garni d'un appareil à flan, cuit jusqu'à caramélisation du dessus puis nappé pour lui donner du brillant. L'enjeu est la régularité d'une pièce à l'autre : même hauteur de fonçage, même cuisson et même coloration sur toute la production.",
     technique: [
       { label: "", value: "" },
       { label: "", value: "" },
@@ -95,7 +68,7 @@ const CREATIONS = [
       },
     ],
     description:
-      "",
+      "Des cakes individuels au chocolat et aux fruits secs, recouverts d'un glaçage chocolat brillant puis décorés d'une rosace de ganache, de noisettes, de pistaches et de morceaux de meringue. L'enjeu est d'obtenir un glaçage net qui épouse la forme du cake, et un décor identique sur toute la série.",
     technique: [
       { label: "", value: "" },
       { label: "", value: "" },
@@ -126,7 +99,7 @@ const CREATIONS = [
       }
     ],
     description:
-      "",
+      "La viennoiserie de référence, réalisée au lycée : une pâte levée feuilletée tourée au beurre, façonnée, apprêtée puis cuite. Les photos suivent ces trois étapes, jusqu'à des croissants bien développés, dorés et au feuilletage bien marqué.",
     technique: [
       { label: "", value: "" },
       { label: "", value: "" },
@@ -149,7 +122,7 @@ const CREATIONS = [
       },
     ],
     description:
-      "",
+      "Une déclinaison individuelle du grand classique : un biscuit chocolat surmonté d'une couche généreuse de mousse au chocolat et de chantilly, recouvert de copeaux de chocolat et d'un léger voile de sucre glace. L'enjeu est d'obtenir des parts régulières, avec des couches bien nettes à la découpe.",
     technique: [
       { label: "", value: "" },
       { label: "", value: "" },
@@ -172,7 +145,7 @@ const CREATIONS = [
       }
     ],
     description:
-      "",
+      "Des éclairs fourrés à la crème au beurre au praliné, entièrement enrobés d'un chocolat aux éclats d'amandes, puis parsemés d'amandes effilées torréfiées pour le croquant. L'enjeu est d'obtenir un enrobage régulier qui couvre toute la pièce, sans coulures ni manques.",
     technique: [
       { label: "", value: "" },
       { label: "", value: "" },
@@ -186,7 +159,7 @@ const CREATIONS = [
   {
     id: "tartenormandepom",
     title: "La Tarte Normande aux Pommes",
-    tags: ["Foncage", "Créations fruitées"],
+    tags: ["Fonçage", "Créations fruitées"],
     date: "novembre 2026",
     images: [
       {
@@ -195,7 +168,7 @@ const CREATIONS = [
       }
     ],
     description:
-      "",
+      "Une tarte normande : des quartiers de pommes disposés en rosace sur un fond de pâte, recouverts d'un appareil crémeux aux œufs, puis parsemés d'amandes effilées et poudré de sucre glace. L'enjeu est de cuire l'appareil à cœur tout en gardant des pommes fondantes qui conservent leur forme.",
     technique: [
       { label: "", value: "" },
       { label: "", value: "" },
@@ -226,7 +199,7 @@ const CREATIONS = [
       }
     ],
     description:
-      "",
+      "Une viennoiserie du quotidien : une pâte levée enrichie au lait et au beurre, façonnée en navettes, dorée puis incisée avant cuisson. L'enjeu est d'obtenir une mie moelleuse et filante, une croûte fine et brillante, et des incisions régulières qui s'ouvrent bien à la cuisson.",
     technique: [
       { label: "", value: "" },
       { label: "", value: "" },
@@ -240,7 +213,7 @@ const CREATIONS = [
   {
     id: "tarteframboise",
     title: "La Tarte Framboise",
-    tags: ["Foncage", "Apprentissage", "Créations fruitées"],
+    tags: ["Fonçage", "Apprentissage", "Créations fruitées"],
     date: "octobre 2026",
     images: [
       {
@@ -249,34 +222,7 @@ const CREATIONS = [
       }
     ],
     description:
-      "",
-    technique: [
-      { label: "", value: "" },
-      { label: "", value: "" },
-      { label: "", value: "" }
-    ],
-    reflection: {
-      positif: "",
-      axes: ""
-    }
-  },
-  {
-    id: "flanpralinenoisette",
-    title: "Le Flan Pâtissier Praliné Noisette",
-    tags: ["Foncage"],
-    date: "octobre 2026",
-    images: [
-      {
-        src: "images/flan_pralin.webp",
-        alt: "Flan Pâtissier Praliné Noisette"
-      },
-      {
-        src: "images/flan_pralin2.webp",
-        alt: "Visuel à la découpe."
-      }
-    ],
-    description:
-      "",
+      "La tarte framboise réalisée en entreprise : un fond de pâte garni de crème, recouvert de framboises serrées et poudrées de sucre glace, puis décoré de groseilles, de myrtilles, de mûres, de fraises et de décor en chocolat. L'enjeu est un garnissage dense et régulier qui ne laisse pas voir la crème, et un décor équilibré.",
     technique: [
       { label: "", value: "" },
       { label: "", value: "" },
@@ -290,7 +236,7 @@ const CREATIONS = [
   {
     id: "tartecitrmer",
     title: "La Tarte Citron Meringuée",
-    tags: ["Foncage"],
+    tags: ["Fonçage"],
     date: "octobre 2026",
     images: [
       {
@@ -299,7 +245,7 @@ const CREATIONS = [
       }
     ],
     description:
-      "",
+      "Une tarte citron meringuée au décor travaillé : un fond de pâte garni de curd citron, recouvert de meringue italienne pochée en pétales disposés en rosace, puis colorée au chalumeau. Des points de crème citron et des tranches de citron complètent le décor. L'enjeu est un pochage régulier et une coloration homogène sur chaque pétale.",
     technique: [
       { label: "", value: "" },
       { label: "", value: "" },
@@ -322,7 +268,7 @@ const CREATIONS = [
       }
     ],
     description:
-      "",
+      "Le grand classique des gâteaux de voyage : un cake moelleux aux fruits confits, nappé après cuisson puis décoré d'amandes effilées, de fruits confits, d'une cerise confite et de la plaquette de l'enseigne, avec un voile de sucre glace sur les bords. L'enjeu est de bien répartir les fruits dans la mie et de garder le moelleux dans le temps.",
     technique: [
       { label: "", value: "" },
       { label: "", value: "" },
@@ -336,11 +282,11 @@ const CREATIONS = [
   {
     id: "flanpralinenoisette",
     title: "Le Flan Pâtissier Praliné Noisette",
-    tags: ["Foncage"],
+    tags: ["Fonçage"],
     date: "octobre 2026",
     images: [
       {
-        src: "images/flan_pralin.webp",
+        src: "images/flan_pralin1.webp",
         alt: "Flan Pâtissier Praliné Noisette"
       },
       {
@@ -349,7 +295,7 @@ const CREATIONS = [
       }
     ],
     description:
-      "",
+      "Une version gourmande du flan pâtissier : un fond de pâte foncé haut, garni d'un appareil au praliné noisette, parsemé de noisettes torréfiées et bordé d'un voile de sucre glace. L'enjeu est d'obtenir un appareil onctueux qui se tient à la découpe, avec un fond bien cuit malgré la hauteur du flan.",
     technique: [
       { label: "", value: "" },
       { label: "", value: "" },
@@ -376,7 +322,7 @@ const CREATIONS = [
       }
     ],
     description:
-      "",
+      "Un entremets inspiré du macaron : deux disques de coque de macaron entourent une crème parfumée à la cardamome, garnie de framboises entières. Servi à l'assiette avec des groseilles et une figue fraîche. L'enjeu est d'obtenir des coques qui gardent leur croquant au contact de la crème, et un montage qui se tient à la découpe.",
     technique: [
       { label: "", value: "" },
       { label: "", value: "" },
